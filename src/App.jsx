@@ -50,6 +50,8 @@ import './App.css';
 //   },
 // ];
 
+const v1 = "Dummy variable..."
+
 
 const popularDishes = [
   {
