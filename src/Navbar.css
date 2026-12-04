@@ -1,0 +1,66 @@
+.navbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #E4ECE5;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 76px;
+}
+
+.navbar-logo {
+  font-size: 21px;
+  font-weight: 800;
+  color: #1B2A21;
+  text-decoration: none;
+  letter-spacing: -0.4px;
+}
+
+.navbar-logo span {
+  color: #2E7D32;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.navbar-links a {
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  color: #5C6F63;
+  transition: color 0.2s ease;
+}
+
+.navbar-links a:hover {
+  color: #2E7D32;
+}
+
+.navbar-login-btn {
+  background-color: #2E7D32;
+  color: #ffffff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.navbar-login-btn:hover {
+  background-color: #236327;
+}
+
+@media (max-width: 768px) {
+  .navbar-links {
+    display: none;
+  }
+}

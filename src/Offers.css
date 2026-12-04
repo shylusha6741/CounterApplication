@@ -1,0 +1,314 @@
+/* .offers-section {
+  padding: 10px 0 72px;
+}
+
+.offer-banner {
+  background: linear-gradient(125deg, #241b16 0%, #3a261b 100%);
+  border-radius: 20px;
+  padding: 44px 56px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32px;
+  color: #ffffff;
+}
+
+.offer-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #F59E0B;
+  margin-bottom: 12px;
+}
+
+.offer-heading {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.18;
+  margin-bottom: 12px;
+  color:#ffffff;
+}
+
+.offer-subtext {
+  font-size: 14px;
+  color: #D2DDD6;
+  margin-bottom: 20px;
+}
+
+.offer-code-pill {
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px dashed rgba(245, 158, 11, 0.7);
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #F8FAF7;
+}
+
+.offer-code-pill strong {
+  color: #F59E0B;
+  letter-spacing: 0.6px;
+}
+
+.offer-badge {
+  width: 116px;
+  height: 116px;
+  border-radius: 50%;
+  background-color: #2E7D32;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 0 12px rgba(46, 125, 50, 0.24);
+}
+
+.offer-percent {
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.offer-off {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  margin-top: 4px;
+}
+
+@media (max-width: 768px) {
+  .offer-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 32px 28px;
+  }
+
+  .offer-heading {
+    font-size: 28px;
+  }
+} */
+
+
+.offers-section {
+  padding: 10px 0 72px;
+}
+
+.offer-ticket {
+  position: relative;
+  background: linear-gradient(125deg, #1B2A21 0%, #263B2E 100%);
+  border-radius: 22px;
+  padding: 44px 52px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 36px;
+  color: #FFFFFF;
+  overflow: hidden;
+  box-shadow: 0 18px 36px rgba(27, 42, 33, 0.14);
+}
+
+/* Circular ticket notches */
+
+
+.offer-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #F59E0B;
+  margin-bottom: 12px;
+}
+
+.offer-heading {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.18;
+  margin-bottom: 12px;
+  color: #FFFFFF;
+}
+
+.offer-subtext {
+  font-size: 14px;
+  color: #D2DDD6;
+  margin-bottom: 24px;
+}
+
+.offer-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.offer-code-pill {
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1px dashed rgba(245, 158, 11, 0.75);
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-size: 13px;
+  color: #F8FAF7;
+}
+
+.offer-code-pill strong {
+  color: #F59E0B;
+  letter-spacing: 0.8px;
+}
+
+.offer-claim-btn {
+  background-color: #2E7D32;
+  color: #FFFFFF;
+  border: none;
+  padding: 11px 22px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.offer-claim-btn:hover {
+  background-color: #236327;
+  transform: translateY(-2px);
+}
+
+.offer-ticket-divider {
+  width: 1px;
+  align-self: stretch;
+  border-left: 2px dashed rgba(255, 255, 255, 0.18);
+}
+
+.offer-ticket-right {
+  flex: 0.6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* .offer-stamp {
+  width: 142px;
+  height: 142px;
+  border-radius: 50%;
+  background-color: #2E7D32;
+  border: 3px dashed rgba(255, 255, 255, 0.45);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  box-shadow: 0 0 0 10px rgba(46, 125, 50, 0.22);
+  transform: rotate(-6deg);
+}
+
+.offer-percent {
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.offer-off {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-top: 3px;
+  color: #F59E0B;
+}
+
+.offer-min {
+  font-size: 10px;
+  color: #E2ECE4;
+  margin-top: 6px;
+} */
+.offer-voucher-card {
+  position: relative;
+  width: 190px;
+  padding: 22px 20px;
+  border-radius: 18px;
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.12) 0%,
+    rgba(46, 125, 50, 0.22) 100%
+  );
+  backdrop-filter: blur(10px);
+  border: 1.5px solid rgba(245, 158, 11, 0.45);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.25),
+    inset 0 0 20px rgba(46, 125, 50, 0.15);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transform: rotate(3deg);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.offer-voucher-card:hover {
+  transform: rotate(0deg) translateY(-4px);
+  box-shadow: 0 22px 40px rgba(0, 0, 0, 0.35),
+    inset 0 0 24px rgba(245, 158, 11, 0.18);
+}
+
+.voucher-badge {
+  background-color: #F59E0B;
+  color: #1B2A21;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+}
+
+.voucher-discount {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 5px;
+  margin-bottom: 8px;
+}
+
+.voucher-percent {
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1;
+  color: #FFFFFF;
+}
+
+.voucher-off {
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #F59E0B;
+}
+
+.voucher-min {
+  font-size: 11px;
+  color: #D2DDD6;
+  border-top: 1px dashed rgba(255, 255, 255, 0.2);
+  padding-top: 8px;
+  width: 100%;
+} 
+
+@media (max-width: 768px) {
+  .offer-ticket {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 32px 28px;
+  }
+
+  .offer-ticket::before,
+  .offer-ticket::after,
+  .offer-ticket-divider {
+    display: none;
+  }
+
+  .offer-heading {
+    font-size: 28px;
+  }
+
+  .offer-ticket-right {
+    width: 100%;
+    justify-content: flex-start;
+  }
+}
