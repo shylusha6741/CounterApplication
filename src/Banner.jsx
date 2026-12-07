@@ -8,11 +8,7 @@ function Banner() {
         <div className="banner-content">
           <span className="banner-tag">GOOD FOOD, GOOD MOOD</span>
           <h1 className="banner-heading">
-            {/* Delicious food,
-            <br />
-            delivered to your
-            <br />
-            door! */}
+           
             Cravings Deserve,
             <br />
             Something Extraordinary.
